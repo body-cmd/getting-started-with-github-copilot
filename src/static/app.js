@@ -142,3 +142,4 @@ document.addEventListener("DOMContentLoaded", () => {
   // Initialize app
   fetchActivities();
 });
+// Activity cards refresh automatically after signup/unregister because fetchActivities re-runs with cache no-store.
